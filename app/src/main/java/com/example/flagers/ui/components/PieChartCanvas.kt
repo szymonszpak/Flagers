@@ -19,32 +19,28 @@ fun PieChartCanvas(
     size: Dp = 250.dp,
     randomizeOrder: Boolean = true
 ) {
-    val hexKey = remember(colors) {
-        colors.map { it.hex.lowercase() }.sorted().joinToString() 
+    val hexStringKey = remember(colors) { 
+        colors.joinToString { it.hex } 
     }
 
-    val colorRanks = remember(hexKey) {
-        if (randomizeOrder) {
-            colors.map { it.hex.lowercase() }.distinct().shuffled().withIndex().associate { it.value to it.index }
-        } else emptyMap()
+    val displayColors = remember(hexStringKey) {
+        if (randomizeOrder) colors.shuffled() else colors
     }
 
-    val startRotation = remember(hexKey) {
+    val startRotation = remember(hexStringKey) {
         if (randomizeOrder) kotlin.random.Random.nextFloat() * 360f else -90f
     }
 
-    val displayColors = if (randomizeOrder && colorRanks.isNotEmpty()) {
-        colors.sortedBy { colorRanks[it.hex.lowercase()] ?: 0 }
-    } else {
-        colors
+    val totalPercentage = remember(colors) {
+        colors.sumOf { it.percentage.toDouble() }.toFloat().let { if (it <= 0f) 1f else it }
     }
 
     Canvas(modifier = modifier.size(size)) {
         var startAngle = startRotation
 
         displayColors.forEach { flagColor ->
-            val normalizedPercentage = if (flagColor.percentage > 1f) flagColor.percentage / 100f else flagColor.percentage
-            val sweepAngle = normalizedPercentage * 360f
+            val weight = flagColor.percentage / totalPercentage
+            val sweepAngle = weight * 360f
             val parseColor = try {
                 val hexString = if (flagColor.hex.startsWith("#")) flagColor.hex else "#${flagColor.hex}"
                 Color(hexString.toColorInt())

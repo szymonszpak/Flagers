@@ -40,6 +40,7 @@ class GameActivity : ComponentActivity() {
                         onLeaderboardClick = {
                             val intent = Intent(this@GameActivity, LeaderboardActivity::class.java)
                             startActivity(intent)
+                            finish()
                         }
                     )
                 }

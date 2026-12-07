@@ -8,7 +8,7 @@ import java.util.UUID
 
 class UserRepository {
 
-    private val db = FirebaseFirestore.getInstance()
+    private val db by lazy { FirebaseFirestore.getInstance() }
 
     companion object {
         private const val PREFS_NAME = "flagers_prefs"
@@ -33,7 +33,8 @@ class UserRepository {
 
     fun saveNickname(context: Context, nickname: String) {
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-        prefs.edit().putString(KEY_NICKNAME, nickname.trim()).apply()    }
+        prefs.edit().putString(KEY_NICKNAME, nickname.trim()).apply()
+    }
 
     fun hasPlayedDailyToday(context: Context, date: String): Boolean {
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -45,6 +46,26 @@ class UserRepository {
         prefs.edit().putBoolean("daily_played_$date", true).apply()
     }
 
+    suspend fun checkIfAlreadyPlayedDaily(context: Context, date: String): Boolean {
+        if (hasPlayedDailyToday(context, date)) {
+            return true
+        }
+
+        return try {
+            val userId = getUserId(context)
+            val docId = "${userId}_$date"
+            val docSnapshot = db.collection("daily_results").document(docId).get().await()
+            if (docSnapshot.exists()) {
+                setPlayedDailyToday(context, date)
+                true
+            } else {
+                false
+            }
+        } catch (e: Exception) {
+            hasPlayedDailyToday(context, date)
+        }
+    }
+
     suspend fun saveDailyResult(
         context: Context,
         date: String,
@@ -52,23 +73,30 @@ class UserRepository {
         attemptsUsed: Int,
         countryName: String
     ) {
+        setPlayedDailyToday(context, date)
+
         val userId = getUserId(context)
         val nickname = getNickname(context).ifEmpty { "Anonymous" }
-
-        val result = hashMapOf(
-            "userId" to userId,
-            "nickname" to nickname,
-            "date" to date,
-            "won" to won,
-            "attemptsUsed" to attemptsUsed,
-            "countryName" to countryName,
-            "timestamp" to System.currentTimeMillis()
-        )
+        val docId = "${userId}_$date"
 
         try {
-            val docId = "${userId}_$date"
+            val existingDoc = db.collection("daily_results").document(docId).get().await()
+            if (existingDoc.exists()) {
+                Log.d("UserRepository", "Daily result already exists for $docId, preventing overwrite")
+                return
+            }
+
+            val result = hashMapOf(
+                "userId" to userId,
+                "nickname" to nickname,
+                "date" to date,
+                "won" to won,
+                "attemptsUsed" to attemptsUsed,
+                "countryName" to countryName,
+                "timestamp" to System.currentTimeMillis()
+            )
+
             db.collection("daily_results").document(docId).set(result).await()
-            setPlayedDailyToday(context, date)
         } catch (e: Exception) {
             Log.e("UserRepository", "Failed to save daily result", e)
         }

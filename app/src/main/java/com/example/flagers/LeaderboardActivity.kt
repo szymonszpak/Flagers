@@ -1,5 +1,6 @@
 package com.example.flagers
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -22,7 +23,13 @@ class LeaderboardActivity : ComponentActivity() {
                     color = MaterialTheme.colorScheme.background
                 ) {
                     LeaderboardScreen(
-                        onBackClick = { finish() }
+                        onBackClick = {
+                            val intent = Intent(this@LeaderboardActivity, MainActivity::class.java).apply {
+                                flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
+                            }
+                            startActivity(intent)
+                            finish()
+                        }
                     )
                 }
             }
