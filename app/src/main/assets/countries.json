@@ -1,141 +1,1009 @@
 [
   {
-    "id": "poland",
-    "name": "Poland",
+    "area": "468",
+    "colors": [
+      {
+        "hex": "#0018A8",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FEDF00",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#D60B18",
+        "percentage": 33.3
+      }
+    ],
     "continent": "Europe",
-    "firstLetter": "P",
-    "area": "312,696 km²",
-    "population": "37.7M",
-    "colors": [
-      { "hex": "#FFFFFF", "percentage": 0.5 },
-      { "hex": "#DC143C", "percentage": 0.5 }
-    ]
+    "firstLetter": "A",
+    "id": "AD",
+    "name": "Andorra",
+    "population": "77000"
   },
   {
-    "id": "chile",
-    "name": "Chile",
-    "continent": "South America",
+    "area": "28748",
+    "colors": [
+      {
+        "hex": "#E41E20",
+        "percentage": 85.0
+      },
+      {
+        "hex": "#000000",
+        "percentage": 15.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "A",
+    "id": "AL",
+    "name": "Albania",
+    "population": "2832000"
+  },
+  {
+    "area": "83871",
+    "colors": [
+      {
+        "hex": "#ED2939",
+        "percentage": 66.6
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "A",
+    "id": "AT",
+    "name": "Austria",
+    "population": "8932000"
+  },
+  {
+    "area": "51197",
+    "colors": [
+      {
+        "hex": "#002395",
+        "percentage": 71.0
+      },
+      {
+        "hex": "#FECB00",
+        "percentage": 25.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 4.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "B",
+    "id": "BA",
+    "name": "Bosnia and Herzegovina",
+    "population": "3280000"
+  },
+  {
+    "area": "30528",
+    "colors": [
+      {
+        "hex": "#000000",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FDDA24",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#EF3340",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "B",
+    "id": "BE",
+    "name": "Belgium",
+    "population": "11589000"
+  },
+  {
+    "area": "110994",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#00966E",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#D62612",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "B",
+    "id": "BG",
+    "name": "Bulgaria",
+    "population": "6927000"
+  },
+  {
+    "area": "207595",
+    "colors": [
+      {
+        "hex": "#D90012",
+        "percentage": 68.0
+      },
+      {
+        "hex": "#008D46",
+        "percentage": 30.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 2.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "B",
+    "id": "BY",
+    "name": "Belarus",
+    "population": "9340000"
+  },
+  {
+    "area": "41284",
+    "colors": [
+      {
+        "hex": "#FF0000",
+        "percentage": 80.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 20.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "CH",
+    "name": "Switzerland",
+    "population": "8636000"
+  },
+  {
+    "area": "9251",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 87.0
+      },
+      {
+        "hex": "#D57800",
+        "percentage": 10.0
+      },
+      {
+        "hex": "#4E5B31",
+        "percentage": 3.0
+      }
+    ],
+    "continent": "Europe",
     "firstLetter": "C",
-    "area": "756,102 km²",
-    "population": "19.5M",
-    "colors": [
-      { "hex": "#D52B1E", "percentage": 0.5 },
-      { "hex": "#FFFFFF", "percentage": 0.33 },
-      { "hex": "#0039A6", "percentage": 0.17 }
-    ]
+    "id": "CY",
+    "name": "Cyprus",
+    "population": "1207000"
   },
   {
-    "id": "germany",
-    "name": "Germany",
+    "area": "78865",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 37.5
+      },
+      {
+        "hex": "#D7141A",
+        "percentage": 37.5
+      },
+      {
+        "hex": "#11457E",
+        "percentage": 25.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "C",
+    "id": "CZ",
+    "name": "Czechia",
+    "population": "10708000"
+  },
+  {
+    "area": "357022",
+    "colors": [
+      {
+        "hex": "#000000",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FF0000",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFCC00",
+        "percentage": 33.4
+      }
+    ],
     "continent": "Europe",
     "firstLetter": "G",
-    "area": "357,022 km²",
-    "population": "84.3M",
-    "colors": [
-      { "hex": "#000000", "percentage": 0.333 },
-      { "hex": "#DD0000", "percentage": 0.333 },
-      { "hex": "#FFCC00", "percentage": 0.334 }
-    ]
+    "id": "DE",
+    "name": "Germany",
+    "population": "83200000"
   },
   {
-    "id": "japan",
-    "name": "Japan",
-    "continent": "Asia",
-    "firstLetter": "J",
-    "area": "377,975 km²",
-    "population": "125.1M",
+    "area": "42933",
     "colors": [
-      { "hex": "#FFFFFF", "percentage": 0.85 },
-      { "hex": "#BC002D", "percentage": 0.15 }
-    ]
+      {
+        "hex": "#C60C30",
+        "percentage": 80.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 20.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "D",
+    "id": "DK",
+    "name": "Denmark",
+    "population": "5831000"
   },
   {
-    "id": "france",
-    "name": "France",
+    "area": "45227",
+    "colors": [
+      {
+        "hex": "#0072CE",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#000000",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "E",
+    "id": "EE",
+    "name": "Estonia",
+    "population": "1331000"
+  },
+  {
+    "area": "505990",
+    "colors": [
+      {
+        "hex": "#AA151B",
+        "percentage": 52.0
+      },
+      {
+        "hex": "#F1BF00",
+        "percentage": 46.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 2.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "ES",
+    "name": "Spain",
+    "population": "47351000"
+  },
+  {
+    "area": "338424",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 70.0
+      },
+      {
+        "hex": "#002F6C",
+        "percentage": 30.0
+      }
+    ],
     "continent": "Europe",
     "firstLetter": "F",
-    "area": "551,695 km²",
-    "population": "68.1M",
-    "colors": [
-      { "hex": "#002395", "percentage": 0.333 },
-      { "hex": "#FFFFFF", "percentage": 0.333 },
-      { "hex": "#ED2939", "percentage": 0.334 }
-    ]
+    "id": "FI",
+    "name": "Finland",
+    "population": "5530000"
   },
   {
-    "id": "italy",
-    "name": "Italy",
+    "area": "551695",
+    "colors": [
+      {
+        "hex": "#002654",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#ED2939",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "F",
+    "id": "FR",
+    "name": "France",
+    "population": "67390000"
+  },
+  {
+    "area": "242495",
+    "colors": [
+      {
+        "hex": "#012169",
+        "percentage": 29.0
+      },
+      {
+        "hex": "#C8102E",
+        "percentage": 37.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 34.0
+      }
+
+    ],
+    "continent": "Europe",
+    "firstLetter": "U",
+    "id": "GB",
+    "name": "United Kingdom",
+    "population": "67215000"
+  },
+  {
+    "area": "131957",
+    "colors": [
+      {
+        "hex": "#0D5EAF",
+        "percentage": 55.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 45.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "G",
+    "id": "GR",
+    "name": "Greece",
+    "population": "10715000"
+  },
+  {
+    "area": "56594",
+    "colors": [
+      {
+        "hex": "#FF0000",
+        "percentage": 36.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 30.4
+      },
+      {
+        "hex": "#0000FF",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "C",
+    "id": "HR",
+    "name": "Croatia",
+    "population": "4036000"
+  },
+  {
+    "area": "93028",
+    "colors": [
+      {
+        "hex": "#CE2939",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#477050",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "H",
+    "id": "HU",
+    "name": "Hungary",
+    "population": "9749000"
+  },
+  {
+    "area": "70273",
+    "colors": [
+      {
+        "hex": "#169B62",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#FF883E",
+        "percentage": 33.3
+      }
+    ],
     "continent": "Europe",
     "firstLetter": "I",
-    "area": "301,340 km²",
-    "population": "58.8M",
-    "colors": [
-      { "hex": "#009246", "percentage": 0.333 },
-      { "hex": "#FFFFFF", "percentage": 0.333 },
-      { "hex": "#CE2B37", "percentage": 0.334 }
-    ]
+    "id": "IE",
+    "name": "Ireland",
+    "population": "4994000"
   },
   {
-    "id": "brazil",
-    "name": "Brazil",
-    "continent": "South America",
-    "firstLetter": "B",
-    "area": "8,515,767 km²",
-    "population": "215.3M",
+    "area": "103000",
     "colors": [
-      { "hex": "#009C3B", "percentage": 0.70 },
-      { "hex": "#FFDF00", "percentage": 0.20 },
-      { "hex": "#002776", "percentage": 0.10 }
-    ]
-  },
-  {
-    "id": "canada",
-    "name": "Canada",
-    "continent": "North America",
-    "firstLetter": "C",
-    "area": "9,984,670 km²",
-    "population": "38.9M",
-    "colors": [
-      { "hex": "#FF0000", "percentage": 0.50 },
-      { "hex": "#FFFFFF", "percentage": 0.50 }
-    ]
-  },
-  {
-    "id": "finland",
-    "name": "Finland",
+      {
+        "hex": "#02529C",
+        "percentage": 70.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 20.0
+      },
+      {
+        "hex": "#DC1E35",
+        "percentage": 10.0
+      }
+    ],
     "continent": "Europe",
-    "firstLetter": "F",
-    "area": "338,145 km²",
-    "population": "5.5M",
-    "colors": [
-      { "hex": "#FFFFFF", "percentage": 0.70 },
-      { "hex": "#003580", "percentage": 0.30 }
-    ]
+    "firstLetter": "I",
+    "id": "IS",
+    "name": "Iceland",
+    "population": "366000"
   },
   {
-    "id": "argentina",
-    "name": "Argentina",
-    "continent": "South America",
-    "firstLetter": "A",
-    "area": "2,780,400 km²",
-    "population": "45.8M",
+    "area": "301340",
     "colors": [
-      { "hex": "#74ACDF", "percentage": 0.60 },
-      { "hex": "#FFFFFF", "percentage": 0.35 },
-      { "hex": "#F6B40E", "percentage": 0.05 }
-    ]
+      {
+        "hex": "#009246",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#CE2B37",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "I",
+    "id": "IT",
+    "name": "Italy",
+    "population": "59554000"
   },
   {
-    "id": "egypt",
-    "name": "Egypt",
-    "continent": "Africa",
-    "firstLetter": "E",
-    "area": "1,002,450 km²",
-    "population": "109.3M",
+    "area": "377835",
     "colors": [
-      { "hex": "#CE1126", "percentage": 0.333 },
-      { "hex": "#FFFFFF", "percentage": 0.333 },
-      { "hex": "#000000", "percentage": 0.334 }
-    ]
+      {
+        "hex": "#FFFFFF",
+        "percentage": 81.0
+      },
+      {
+        "hex": "#BC002D",
+        "percentage": 19.0
+      }
+    ],
+    "continent": "Asia",
+    "firstLetter": "J",
+    "id": "JP",
+    "name": "Japan",
+    "population": "127288000"
+  },
+  {
+    "area": "160",
+    "colors": [
+      {
+        "hex": "#002B7F",
+        "percentage": 48.0
+      },
+      {
+        "hex": "#CE1126",
+        "percentage": 50.0
+      },
+      {
+        "hex": "#FFD83D",
+        "percentage": 2.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "L",
+    "id": "LI",
+    "name": "Liechtenstein",
+    "population": "38100"
+  },
+  {
+    "area": "65300",
+    "colors": [
+      {
+        "hex": "#FDB913",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#006A44",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#C1272D",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "L",
+    "id": "LT",
+    "name": "Lithuania",
+    "population": "2794000"
+  },
+  {
+    "area": "2586",
+    "colors": [
+      {
+        "hex": "#ED2939",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#00A1DE",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "L",
+    "id": "LU",
+    "name": "Luxembourg",
+    "population": "632000"
+  },
+  {
+    "area": "64589",
+    "colors": [
+      {
+        "hex": "#9E3039",
+        "percentage": 80.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 20.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "L",
+    "id": "LV",
+    "name": "Latvia",
+    "population": "1901000"
+  },
+  {
+    "area": "2",
+    "colors": [
+      {
+        "hex": "#CE1126",
+        "percentage": 50.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 50.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "M",
+    "id": "MC",
+    "name": "Monaco",
+    "population": "39200"
+  },
+  {
+    "area": "33846",
+    "colors": [
+      {
+        "hex": "#0036A7",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFD100",
+        "percentage": 31.4
+      },
+      {
+        "hex": "#CC092F",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#A5682A",
+        "percentage": 2.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "M",
+    "id": "MD",
+    "name": "Moldova",
+    "population": "2620000"
+  },
+  {
+    "area": "13812",
+    "colors": [
+      {
+        "hex": "#C40308",
+        "percentage": 82.0
+      },
+      {
+        "hex": "#D4AF37",
+        "percentage": 15.0
+      },
+      {
+        "hex": "#004887",
+        "percentage": 2.0
+      },
+      {
+        "hex": "#007A33",
+        "percentage": 1.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "M",
+    "id": "ME",
+    "name": "Montenegro",
+    "population": "621000"
+  },
+  {
+    "area": "25713",
+    "colors": [
+      {
+        "hex": "#CE2029",
+        "percentage": 70.0
+      },
+      {
+        "hex": "#F8E92E",
+        "percentage": 30.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "N",
+    "id": "MK",
+    "name": "North Macedonia",
+    "population": "2077000"
+  },
+  {
+    "area": "316",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 48.0
+      },
+      {
+        "hex": "#CF142B",
+        "percentage": 50.0
+      },
+      {
+        "hex": "#CCCCCC",
+        "percentage": 2.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "M",
+    "id": "MT",
+    "name": "Malta",
+    "population": "514000"
+  },
+  {
+    "area": "41543",
+    "colors": [
+      {
+        "hex": "#AE1C28",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#21468B",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "N",
+    "id": "NL",
+    "name": "Netherlands",
+    "population": "17441000"
+  },
+  {
+    "area": "323802",
+    "colors": [
+      {
+        "hex": "#BA0C2F",
+        "percentage": 60.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 20.0
+      },
+      {
+        "hex": "#00205B",
+        "percentage": 20.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "N",
+    "id": "NO",
+    "name": "Norway",
+    "population": "5379000"
+  },
+  {
+    "area": "312696",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 50.0
+      },
+      {
+        "hex": "#DC143C",
+        "percentage": 50.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "P",
+    "id": "PL",
+    "name": "Poland",
+    "population": "38000000"
+  },
+  {
+    "area": "92212",
+    "colors": [
+      {
+        "hex": "#046A38",
+        "percentage": 36.0
+      },
+      {
+        "hex": "#DA291C",
+        "percentage": 55.0
+      },
+      {
+        "hex": "#FFE900",
+        "percentage": 4.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 3.0
+      },
+      {
+        "hex": "#002D72",
+        "percentage": 2.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "P",
+    "id": "PT",
+    "name": "Portugal",
+    "population": "10295000"
+  },
+  {
+    "area": "238391",
+    "colors": [
+      {
+        "hex": "#002B7F",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#FCD116",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#CE1126",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "R",
+    "id": "RO",
+    "name": "Romania",
+    "population": "19286000"
+  },
+  {
+    "area": "88361",
+    "colors": [
+      {
+        "hex": "#C6363C",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#0C4076",
+        "percentage": 27.4
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 36.3
+      },
+      {
+        "hex": "#dbc72a",
+        "percentage": 3.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "RS",
+    "name": "Serbia",
+    "population": "6908000"
+  },
+  {
+    "area": "17098242",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#0039A6",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#D52B1E",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "R",
+    "id": "RU",
+    "name": "Russia",
+    "population": "144100000"
+  },
+  {
+    "area": "450295",
+    "colors": [
+      {
+        "hex": "#004B87",
+        "percentage": 70.0
+      },
+      {
+        "hex": "#FFCD00",
+        "percentage": 30.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "SE",
+    "name": "Sweden",
+    "population": "10350000"
+  },
+  {
+    "area": "20273",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#005CE6",
+        "percentage": 33.4
+      },
+      {
+        "hex": "#FF0000",
+        "percentage": 33.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "SI",
+    "name": "Slovenia",
+    "population": "2100000"
+  },
+  {
+    "area": "49035",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 33.3
+      },
+      {
+        "hex": "#0B4EA2",
+        "percentage": 31.4
+      },
+      {
+        "hex": "#EE1C25",
+        "percentage": 35.3
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "SK",
+    "name": "Slovakia",
+    "population": "5459000"
+  },
+  {
+    "area": "61",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "percentage": 44.0
+      },
+      {
+        "hex": "#55B5E7",
+        "percentage": 48.0
+      },
+      {
+        "hex": "#009A44",
+        "percentage": 4.0
+      },
+      {
+        "hex": "#F3D03E",
+        "percentage": 4.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "S",
+    "id": "SM",
+    "name": "San Marino",
+    "population": "34000"
+  },
+  {
+    "area": "603628",
+    "colors": [
+      {
+        "hex": "#0057B7",
+        "percentage": 50.0
+      },
+      {
+        "hex": "#FFDD00",
+        "percentage": 50.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "U",
+    "id": "UA",
+    "name": "Ukraine",
+    "population": "41418000"
+  },
+  {
+    "area": "1",
+    "colors": [
+      {
+        "hex": "#FFE000",
+        "percentage": 52.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 47.0
+      },
+      {
+        "hex": "#A61C1C",
+        "percentage": 1.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "V",
+    "id": "VA",
+    "name": "Vatican City",
+    "population": "800"
+  },
+  {
+    "area": "10887",
+    "colors": [
+      {
+        "hex": "#244AA5",
+        "percentage": 80.0
+      },
+      {
+        "hex": "#D0A650",
+        "percentage": 10.0
+      },
+      {
+        "hex": "#FFFFFF",
+        "percentage": 10.0
+      }
+    ],
+    "continent": "Europe",
+    "firstLetter": "K",
+    "id": "XK",
+    "name": "Kosovo",
+    "population": "1810000"
   }
 ]

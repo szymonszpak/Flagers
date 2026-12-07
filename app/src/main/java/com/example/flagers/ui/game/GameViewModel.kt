@@ -20,7 +20,7 @@ import java.util.TimeZone
 
 class GameViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val repository = CountryRepository()
+    private val repository = CountryRepository(application)
     private val userRepository = UserRepository()
     
     private val _isLoading = MutableStateFlow(true)
@@ -39,7 +39,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             sdf.timeZone = TimeZone.getTimeZone("UTC")
             val todayDateString = sdf.format(Date())
 
-            if (mode == GameMode.DAILY && userRepository.hasPlayedDailyToday(getApplication(), todayDateString)) {
+            if (mode == GameMode.DAILY && userRepository.checkIfAlreadyPlayedDaily(getApplication(), todayDateString)) {
                 val countryToPlay = repository.getDailyCountry(todayDateString)
                 _uiState.value = GameState(
                     gameMode = GameMode.DAILY,

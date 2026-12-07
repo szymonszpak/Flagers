@@ -1,51 +1,33 @@
 package com.example.flagers.data
 
+import android.content.Context
 import android.util.Log
-import com.google.firebase.firestore.FirebaseFirestore
-import kotlinx.coroutines.tasks.await
+import com.google.gson.Gson
+import com.google.gson.reflect.TypeToken
 
-class CountryRepository {
+class CountryRepository(private val context: Context? = null) {
 
-    private val db = FirebaseFirestore.getInstance()
     private var cachedCountries: List<Country> = emptyList()
 
-    suspend fun getCountries(): List<Country> {
+    fun getCountries(): List<Country> {
         if (cachedCountries.isNotEmpty()) {
             return cachedCountries
         }
 
+        if (context == null) {
+            Log.e("CountryRepository", "Context is null, cannot load countries from assets")
+            return emptyList()
+        }
+
         return try {
-            val snapshot = db.collection("flags").get().await()
-
-            val fetchedCountries = snapshot.documents.mapNotNull { doc ->
-                val name = doc.getString("name") ?: return@mapNotNull null
-
-                val colorsList = doc.get("colors") as? List<Map<String, Any>> ?: emptyList()
-
-                val flagColors = colorsList.mapNotNull { colorMap ->
-                    val hex = colorMap["hex"] as? String
-                    val percentage = (colorMap["percentage"] as? Number)?.toFloat()
-                    if (hex != null && percentage != null) {
-                        FlagColor(hex, percentage)
-                    } else null
-                }
-
-                Country(
-                    id = doc.id,
-                    name = name,
-                    continent = doc.getString("continent") ?: "",
-                    area = doc.getString("area") ?: "",
-                    population = doc.getString("population") ?: "",
-                    colors = flagColors
-                )
-            }
-
-            cachedCountries = fetchedCountries
-            fetchedCountries
-
+            val jsonString = context.assets.open("countries.json").bufferedReader().use { it.readText() }
+            val listType = object : TypeToken<List<Country>>() {}.type
+            val countries: List<Country> = Gson().fromJson(jsonString, listType)
+            cachedCountries = countries
+            countries
         } catch (e: Exception) {
-            Log.e("CountryRepository", "Failed downloading flag", e)
-            emptyList<Country>()
+            Log.e("CountryRepository", "Failed loading countries from assets JSON", e)
+            emptyList()
         }
     }
 
